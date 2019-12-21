@@ -4,7 +4,7 @@ EbbyCalc is a simple to use calculator targeted mainly at iPads, with large butt
 
 ## How does EbbyCalc use your data?
 
-The simple answer is that we don't!  EbbyCalc collects and transmits NO user data.  Any data you enter (in this case, for your calculations) is is kept local to that app and not transmitted back to Ebbyware Software at any time.
+The simple answer is that we don't!  EbbyCalc collects and transmits NO user data.  Any data you enter (in this case, for your calculations) is is kept local to the app and not transmitted back to Ebbyware Software at any time.
 
 The sole possible exception is if you have elected to share diagnostic information, which can help developers improve apps by providing crash data for analysis.  In that case, personal information present in memory at the time of the crash may be exposed to the developers.  We pledge to use such data only for debugging purposes, and to purge any and all such data from our systems as rapidly as possible.
 
